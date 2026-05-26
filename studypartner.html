@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWithMe Dashboard</title>
+    <link rel="stylesheet" href="../STYLE/studypartner.css">
+</head>
+<body>
+  <div class="sidebar">
+        <div class="brand"><h3>StudyWithMe</h3></div>
+        
+        <div class="sidebar-profile">
+            <img src="../profilepicture.png" alt="Profile" class="sidebar-avatar">
+            <h4>Sophia Tom</h4>
+        </div>
+
+        <nav class="menu">
+            <a href="dashboard.html" id="godashboard">🏠 Dashboard</a>
+            <a href="mycourse.html">📚 My courses</a>
+            <a href="schedule.html" >📅 Schedule</a> 
+            <a href="studypartner.html" class="active">👤 STUDYPARTNER</a>
+            <a href="setting.html">⚙️ Settings</a>
+            <a href="aboutus.html" >About us</a>
+        </nav>
+
+          <div class="sidebar-bottom">
+                <button class="logout-btn" id="logoutBtn">Log out</button>
+            </div>
+    </div>
+
+<div class="main-content">
+            <button class="header-btn">study partner</button>
+
+            <div class="partner-card">
+                <div class="radio-container">
+                    <input type="radio" name="partner" value="Adiam Allene" checked onclick="changeChat(this.value)">
+                </div>
+                <div class="partner-info">
+                    <h3>NAME: Adiam allene</h3>
+                    <p class="sub-text">Looking for math study partner</p>
+                    <div class="detail-row"><span>📖</span> Computer science, math, biology</div>
+                    <div class="detail-row"><span>🕒</span> Monday, Wednesday, Friday</div>
+                    <div class="detail-row"><span>📍</span> Campus Library</div>
+                </div>
+            </div>
+
+            <div class="partner-card">
+                <div class="radio-container">
+                    <input type="radio" name="partner" value="Reem Abdu" onclick="changeChat(this.value)">
+                </div>
+                <div class="partner-info">
+                    <h3>NAME: Reem Abdu</h3>
+                    <p class="sub-text">Looking for biology study partner</p>
+                    <div class="detail-row"><span>📖</span> BIOLOGY, CHEMISTRY</div>
+                    <div class="detail-row"><span>🕒</span> TUESDAY, THURSDAY</div>
+                    <div class="detail-row"><span>📍</span> Abrehut library</div>
+                </div>
+            </div>
+
+            <div class="partner-card">
+                <div class="radio-container">
+                    <input type="radio" name="partner" value="Helen Tesfaye" onclick="changeChat(this.value)">
+                </div>
+                <div class="partner-info">
+                    <h3>NAME: Helen tesfaye</h3>
+                    <p class="sub-text">Looking for cocs study partner</p>
+                    <div class="detail-row"><span>📖</span> ALGORITHMS, DLD</div>
+                    <div class="detail-row"><span>🕒</span> WEDNESDAY</div>
+                    <div class="detail-row"><span>📍</span> Abrehut library</div>
+                </div>
+            </div>
+
+             <div class="partner-card">
+                <div class="radio-container">
+                    <input type="radio" name="partner" value="Hayat Jihad" onclick="changeChat(this.value)">
+                </div>
+                <div class="partner-info">
+                    <h3>NAME: hayat jihad</h3>
+                    <p class="sub-text">LOOKING FOR SOCIAL STUDY PARTENER</p>
+                    <div class="detail-row"><span>📖</span> ALGORITHMS, DLD</div>
+                    <div class="detail-row"><span>🕒</span> SATURDAY, MONDAY</div>
+                    <div class="detail-row"><span>📍</span> New Building library</div>
+                </div>
+            </div>
+
+            <footer class="footer">
+                &copy; 2026 copyright StudyWithMe
+             </footer>
+        </div>
+
+        <div class="chat-section">
+            <h2 class="chat-title">CHATS</h2>
+            <div id="active-chat-name">Adiam Allene</div>
+            <div class="chat-footer">
+                <textarea id="msg-input" placeholder="messages..."></textarea>
+                <button class="send-btn" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+             
+            
+
+
+    <script src="../script/studypartner.js"></script>
+    <script src="../SCRIPT/global.js"></script>
+</body>
+</html>

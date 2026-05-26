@@ -1,0 +1,90 @@
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWithMe</title>
+    <link rel="stylesheet" href="../STYLE/dashoard.css"> 
+ </head>
+ <body>
+    <div class="sidebar">
+        <div class="brand"><h3>StudyWithMe</h3></div>
+        
+        <div class="sidebar-profile">
+            <img src="../profilepicture.png" alt="Profile" class="sidebar-avatar">
+           <h4 id="sidebarName">Loading...</h4>
+        </div>
+
+        <nav class="menu">
+            <a href="dashboard.html"  class="active">🏠 Dashboard</a>
+            <a href="mycourse.html">📚 My courses</a>
+            <a href="schedule.html">📅 Schedule</a> 
+            <a href="studypartner.html">👤 STUDYPARTNER</a>
+            <a href="setting.html">⚙️ Settings</a>
+            <a href="aboutus.html" >About us</a>
+        </nav>
+            <div class="sidebar-bottom">
+                <button class="logout-btn" id="logoutBtn">Log out</button>
+            </div>
+    </div>
+
+<main class="main-content">
+            <header class="top-header">
+               <h1 class="greeting" id="greetingName">HELLO!</h1>
+                <div class="header-tools">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Value">
+                        <class="search-bar" onclick="alert('Searching...')"></i>
+                    </div>
+                    <i class="fas fa-bell icon-btn" onclick="alert('No new notifications')"></i>
+                    <i class="fas fa-ellipsis-v icon-btn"></i>
+                </div>
+            </header>
+
+            <section class="dashboard-body">
+                <div class="center-col">
+                    <div class="card">
+                        <h3>Upcoming events</h3>
+                        <div class="list-item">software presentation on 10 december</div>
+                        <div class="list-item">Mid exam on next thursday</div>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="purple-text">QUICK LINK FOR RESOURCES</h3>
+                        <button class="link-btn" onclick="window.open('https://youtube.com')">YOUTUBE LINKS</button>
+                        <button class="link-btn" onclick="alert('Opening PDFs...')">PDF'S AND DOCUMENTS</button>
+                        <button class="link-btn" onclick="alert('Loading Materials...')">CLASS MATERIALS AND NOTES</button>
+                        <button class="link-btn" onclick="window.open('https://drive.google.com')">GOOGLE DRIVE LINKS</button>
+                    </div>
+                </div>
+
+                <aside class="right-col card">
+                    <h3 class="purple-text">MY TASKS</h3>
+                    
+                    <div class="task-circle-box">
+                        <p>Attendance</p>
+                        <div class="circle" style="--percent: 30%; --color: #4B244A;"><span>30%</span></div>
+                    </div>
+
+                    <div class="task-circle-box">
+                        <p>Homework</p>
+                        <div class="circle" style="--percent: 80%; --color: #4B244A;"><span>80%</span></div>
+                    </div>
+
+                    <div class="task-circle-box">
+                        <p>Projects</p>
+                        <div class="circle" style="--percent: 50%; --color: #C9A7BB;"><span>50%</span></div>
+                    </div>
+                </aside>
+            </section>
+
+            <footer class="footer">
+                © 2026 copyright StudyWithMe
+            </footer>
+        </main>
+    </div>
+<script src="../SCRIPT/global.js"></script>
+    <script src="../script/dashboard.js"></script>
+</body>
+</html>

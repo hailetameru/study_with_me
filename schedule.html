@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWithMe Dashboard</title>
+    <link rel="stylesheet" href="../STYLE/schedule.css">
+</head>
+<body>
+  <div class="sidebar">
+        <div class="brand"><h3>StudyWithMe</h3></div>
+        
+        <div class="sidebar-profile">
+            <img src="../profilepicture.png" alt="Profile" class="sidebar-avatar">
+            <h4>Sophia Tom</h4>
+        </div>
+
+        <nav class="menu">
+            <a href="dashboard.html" id="godashboard">🏠 Dashboard</a>
+            <a href="mycourse.html">📚 My courses</a>
+            <a href="schedule.html"  class="active">📅 Schedule</a> 
+            <a href="studypartner.html">👤 STUDYPARTNER</a>
+            <a href="setting.html">⚙️ Settings</a>
+            <a href="aboutus.html" >About us</a>
+        </nav>
+
+       <div class="sidebar-bottom">
+                <button class="logout-btn" id="logoutBtn">Log out</button>
+            </div>
+
+        </div>
+
+        <div class="main-screen">
+            
+            <div class="box">
+                <span class="box-title">Enter time</span>
+                <div class="timer-flex">
+                    <div class="input-set">
+                        <input type="number" id="hh" value="00">
+                        <span class="small-label">Hour</span>
+                    </div>
+                    <span class="dots">:</span>
+                    <div class="input-set">
+                        <input type="number" id="mm" value="20">
+                        <span class="small-label">Minute</span>
+                    </div>
+                    <span class="dots">:</span>
+                    <div class="input-set">
+                        <input type="number" id="ss" value="00">
+                        <span class="small-label">Second</span>
+                    </div>
+
+                    <div class="am-pm-box">
+                        <button id="am" class="toggle active">AM</button>
+                        <button id="pm" class="toggle">PM</button>
+                    </div>
+                </div>
+
+                <div class="box-footer">
+                    <span class="clock-icon">🕒</span>
+                    <div class="btns">
+                        <button class="gray-btn" id="cancelTimer">Cancel</button>
+                        <button class="purple-btn" id="okTimer">OK</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <span class="box-title">checklist</span>
+             <div class="task-list" id="taskList">
+    <!-- loaded from database -->
+        </div>
+<button onclick="addTask()" 
+    style="margin-top:10px; background:#4B244A; color:white; 
+    border:none; padding:8px 16px; border-radius:8px; cursor:pointer;">
+    + Add Task
+</button> 
+            </div>
+        <footer class="footer">
+                © 2026 copyright StudyWithMe
+            </footer>
+        </main>
+             
+        </div>
+        
+   <script src="../SCRIPT/global.js"></script>
+    <script src="../SCRIPT/schedule.js"></script>
+</body>
+</html>

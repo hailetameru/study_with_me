@@ -1,0 +1,319 @@
+
+sidebar css
+/* General Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f5f5f5;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* SIDEBAR (Consistent with previous pages) */
+.sidebar {
+    width: 220px;
+    background-color: #C3A6C0;
+    color: #4A144B;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0 20px 20px;
+    border-radius: 25PX;
+    height: 660px;
+}
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.sidebar-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #4A144B;
+    font-weight: 600;
+}
+
+.menu a.active {
+    background-color: white;
+    border-radius: 30px 0 0 30px;
+}
+
+/* Sidebar Hover Effect */
+.menu a:hover {
+    background-color: #ffffff; /* Becomes white on hover */
+    border-radius: 30px 0 0 30px; /* Matches the 'active' tab shape */
+    color: #4A144B; /* Keeps the text dark for visibility */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+/* Hover effect for Update Profile and Apply Theme Changes buttons */
+.save-btn:hover {
+    background-color: #c7acc2; /* Becomes white on hover */
+    color: #4A144B;            /* Changes text color to purple for visibility */
+    border: 2px solid #4A144B; /* Adds a purple border so the button remains defined */
+    transition: all 0.3s ease; /* Makes the transition smooth */
+    cursor: pointer;           /* Ensures the pointer cursor appears */
+}
+.sidebar-bottom { 
+    display: flex; 
+    justify-content: center; }
+    
+.logout-btn { 
+    margin-top: 130px;
+    padding: 10px 40px;
+     border-radius: 10px;
+      border: none; 
+      font-weight: bold; 
+      background: white;
+       cursor: pointer; 
+       color: #431f4d; }
+
+/** MAIN AREA CENTERED */
+.main-content { 
+    flex: 1; 
+    padding: 40px;
+     display: flex; 
+     flex-direction: column; 
+    align-items: center;
+     overflow-y: auto; 
+     background-color: #ffffff;
+}
+.header-profile { text-align: center;
+     margin-bottom: 30px; 
+    }
+.avatar-circle { 
+    width: 130px;
+     height: 130px; border-radius: 50%; 
+     border: 4px solid #C3A6C0;
+      cursor: pointer;
+       display: block; 
+       margin: 0 auto;
+     }
+.header-profile p {
+     margin-top: 10px;
+      font-weight: bold; 
+      cursor: pointer; 
+      font-size: 0.9rem;
+     }
+
+/* BALANCED GRID */
+.settings-grid {
+     display: flex;
+      gap: 40px;
+       width: 100%;
+        max-width: 1000px;
+         justify-content: center;
+         }
+.card { 
+    flex: 1;
+     padding: 30px;
+      border: 1px solid #ddd; 
+      border-radius: 25px;
+       background: #fff;
+        display: flex;
+         flex-direction: column; 
+        }
+h2 { 
+    text-align: center;
+     margin-bottom: 25px;
+      font-size: 1.5rem;
+       color: #4A144B;
+     }
+
+.row {
+     display: flex;
+      align-items: center;
+       margin-bottom: 25px;
+     }
+label {
+     width: 160px;
+      font-weight: bold; 
+      font-size: 0.9rem;
+     }
+input[type="text"], input[type="password"], select, input[type="range"] { 
+    flex: 1; 
+    padding: 10px;
+     border: 1px solid #ccc;
+     background-color: lightgray;
+      border-radius: 8px; 
+    }
+.gender-box { display: flex; 
+    gap: 15px;
+ }
+.pass-stack { display: flex; 
+    flex-direction: column;
+     gap: 10px; 
+     flex: 1;
+     }
+
+.save-btn {
+     margin-top: auto; 
+     padding: 15px;
+      background: lightgray;
+       color: white;
+        border: none;
+         border-radius: 12px;
+         font-weight: bold;
+          cursor: pointer; 
+        }
+
+.footer {
+     margin-top: auto;
+     padding-top: 40px;
+      text-align: center;
+     }
+
+     @media screen and (max-width: 1024px) {
+    
+    * { box-sizing: border-box; }
+
+    /* 1. Reset the Layout */
+    body {
+        display: block; /* Removes any side-by-side desktop flex */
+        padding: 10px;
+        flex-wrap: nowrap;
+        overflow-y: auto;
+        overflow-x: hidden;
+      
+    }
+
+    /* 2. Turn Sidebar into the Top Purple Bar */
+    .sidebar {
+        width: 100%;
+        height: 50px;
+        position: relative;
+        flex-direction: row; /* Makes it horizontal */
+        background-color: #C9A7BB; /* Light purple from image */
+        padding: 10px 15px;
+        display: flex;
+        justify-content: space-between;
+       align-items: center;
+        border-radius: 15px;
+        margin-left: 30px;
+        margin-bottom: 20px;
+    }
+
+    .brand, .sidebar-profile h4 {
+        display: none; /* Hides text to match the icon-only look in the image */
+
+    }
+
+    /* 3. Navigation Icons */
+    .menu {
+        display: flex;
+        flex-direction: row;
+        gap: 3px;
+        flex-wrap: nowrap;
+    }
+
+    .menu a {
+        text-decoration: none;
+        font-size: 7px;
+        text-align: center;
+        color: #4B244A;
+        padding: 5px;
+        
+    }
+
+    /* Active tab "cut-out" effect */
+    .menu a.active {
+        background: white;
+        border-radius: 8px;
+        margin-top: 0;
+        margin-left: 3px;
+        padding: 5px 5px 5px 5px;
+    }
+
+    /* 8. Logout Button */
+    .logout-btn {
+        margin-top: 10px;
+        background: white;
+        color: #4B244A;
+        padding: 5px 10px;
+        font-size: 12px;
+        border-radius: 10px;
+    }
+.main-content {
+        margin-right: 30px;
+        padding: 10px;
+        width: 400px;
+        flex-direction: column;
+        align-content: center;
+        margin-left: 10px;
+        text-align: center;
+    }
+
+    /* Profile Section */
+    .header-profile {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .avatar-circle {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto;
+    }
+
+    #changeText {
+        font-weight: bold;
+        text-decoration: underline;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    /* Cards & Inputs */
+    .settings-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        border: 1px solid #ddd;
+        border-radius: 15px;
+        padding: 20px;
+        background: #fff;
+    }
+
+    .card h2 {
+        text-align: center;
+        font-size: 18px;
+        color: #4B244A;
+        margin-bottom: 20px;
+    }
+
+    .row {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 15px;
+    }
+
+    /* Pill-shaped inputs from image */
+    input[type="text"], input[type="password"], select {
+        width: 100%;
+        background-color: #e9e9e9;
+        border: none;
+        border-radius: 10px;
+        padding: 12px;
+        margin-top: 5px;
+    }
+}

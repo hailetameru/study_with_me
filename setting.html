@@ -1,0 +1,97 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWithMe</title>
+    <link rel="stylesheet" href="../STYLE/settings.css"> 
+ </head>
+ <body>
+    <div class="sidebar">
+        <div class="brand"><h3>StudyWithMe</h3></div>
+        
+        <div class="sidebar-profile">
+            <img src="../profilepicture.png" alt="Profile" class="sidebar-avatar">
+            <h4>Sophia Tom</h4>
+        </div>
+
+        <nav class="menu">
+            <a href="dashboard.html" id="godashboard">🏠 Dashboard</a>
+            <a href="mycourse.html">📚 My courses</a>
+            <a href="schedule.html">📅 Schedule</a> 
+            <a href="studypartner.html">👤 STUDYPARTNER</a>
+            <a href="setting.html"  class="active" >⚙️ Settings</a>
+            <a href="aboutus.html" >About us</a>
+        </nav>
+
+          <div class="sidebar-bottom">
+                <button class="logout-btn" id="logoutBtn">Log out</button>
+            </div>
+    </div>
+<div class="main-content" id="mainArea">
+        
+        <div class="header-profile">
+            <input type="file" id="fileInput" hidden accept="image/*">
+            <img src="../profilepicture.png" id="profileDisplay" class="avatar-circle">
+            <p id="changeText" class="theme-text">change profile picture</p>
+        </div>
+
+        <div class="settings-grid">
+            <div class="card">
+                <h2 class="theme-text">PROFILE SETTING</h2>
+                <div class="row">
+                    <label class="theme-text">Change profile name:</label>
+                    <input type="text" id="nameInput" placeholder="Enter Name">
+                </div>
+                <div class="row">
+                    <label class="theme-text">Change password:</label>
+                    <div class="pass-stack">
+                        <input type="password" id="p1" placeholder="New Password">
+                        <input type="password" id="p2" placeholder="Confirm Password">
+                    </div>
+                </div>
+                <div class="row">
+                    <label class="theme-text">Change Gender:</label>
+                    <div class="gender-box">
+                        <label><input type="radio" name="gender"> Female</label>
+                        <label><input type="radio" name="gender" checked> Male</label>
+                    </div>
+                </div>
+                <button onclick="saveProfile()" class="save-btn">Update Profile</button>
+            </div>
+
+            <div class="card">
+                <h2 class="theme-text">THEME SETTING</h2>
+                <div class="row">
+                    <label class="theme-text">Change text color:</label>
+                    <select id="textColorSelect">
+                        <option value="#4A144B">Muted Purple</option>
+                        <option value="#000000">Black</option>
+                        <option value="#1a73e8">Blue</option>
+                    </select>
+                </div>
+                <div class="row">
+                    <label class="theme-text">Change font size:</label>
+                    <input type="range" id="sizeSlider" min="12" max="28" value="16">
+                </div>
+                <div class="row">
+                    <label class="theme-text">Background color:</label>
+                    <select id="bgColorSelect">
+                        <option value="#ffffff">Pure White</option>
+                        <option value="#f8f9fa">Soft Grey</option>
+                        <option value="#fef7e0">Warm Sand</option>
+                    </select>
+                </div>
+                <button onclick="saveTheme()" class="save-btn">Apply Theme Changes</button>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p class="theme-text">2026 copyright</p>
+        </footer>
+    </div>
+        
+<script src="../SCRIPT/global.js"></script>
+    <script src="../SCRIPT/setting.js"></script>
+</body>
+</html>

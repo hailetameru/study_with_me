@@ -1,0 +1,313 @@
+
+sidebar css
+/* General Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color: #f5f5f5;
+    overflow: hidden;
+    text-align: cente;
+}
+
+/* SIDEBAR (Consistent with previous pages) */
+.sidebar {
+    width: 220px;
+    background-color: #C3A6C0;
+    color: #4A144B;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0 20px 20px;
+    border-radius: 25PX;
+    height: 660px;
+    text-align: center;
+}
+
+.sidebar-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.sidebar-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.menu a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #4A144B;
+    font-weight: 600;
+}
+
+.menu a.active {
+    background-color: white;
+    border-radius: 30px 0 0 30px;
+}
+
+/* Sidebar Hover Effect */
+.menu a:hover {
+    background-color: #ffffff; /* Becomes white on hover */
+    border-radius: 30px 0 0 30px; /* Matches the 'active' tab shape */
+    color: #4A144B; /* Keeps the text dark for visibility */
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.sidebar-bottom { 
+    display: flex; 
+    justify-content: center; }
+.logout-btn { 
+    margin-top: 130px;
+    padding: 10px 40px;
+     border-radius: 10px;
+      border: none; 
+      font-weight: bold; 
+      background: white;
+       cursor: pointer; 
+       color: #431f4d; }
+
+
+/* Main Area */
+.main-screen {
+     flex: 1; 
+     background: #F9F9F9; 
+     padding: 60px; 
+     display: flex; 
+     flex-direction: column; 
+     gap: 30px; }
+
+.box { 
+    background: #EEEBF0; 
+    border-radius: 30px; 
+    padding: 35px; 
+    width: 100%; 
+    text-align: center;
+    max-width: 1000px; }
+.box-title { 
+    color: #777; 
+    font-size: 0.9rem; 
+    display: block; 
+    margin-bottom: 20px; }
+
+/* Timer */
+.timer-flex { 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 15px; }
+.input-set { 
+    display: flex;
+     flex-direction: column; 
+     align-items: center; }
+.input-set input {
+    width: 120px; 
+    height: 100px; 
+    font-size: 3.5rem;
+     text-align: center;
+    border: 3px solid #5D3F6A; 
+    border-radius: 20px; 
+    color: #5D3F6A;
+}
+.small-label { 
+    color: #888; 
+    font-size: 0.9rem; 
+    margin-top: 10px; }
+
+.dots { 
+    font-size: 3rem;
+     color: #5D3F6A; 
+     margin-bottom: 30px; 
+    }
+
+/* AM PM Toggle */
+.am-pm-box { 
+    border: 2px solid #ccc; 
+    border-radius: 12px; 
+    background: white; 
+    overflow: hidden; 
+    margin-left: 15px; 
+}
+.toggle { 
+    border: none; 
+    background: none; 
+    padding: 12px 18px; 
+    cursor: pointer; 
+    color: #999; 
+    font-weight: bold; 
+}
+.toggle.active { 
+    background: #D9D9D9; 
+    color: #333; }
+
+.box-footer { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+     margin-top: 30px; }
+.clock-icon { 
+    font-size: 2rem; 
+    color: #555; }
+.btns button { 
+    border: none;
+     background: none; 
+     font-size: 1.2rem; 
+     font-weight: bold; 
+     cursor: pointer; 
+     margin-left: 20px; }
+.gray-btn { 
+    color: #bbb; 
+}
+.purple-btn {
+     color: #6c5ce7;
+     }
+
+/* Checklist Logic from p4.jpg */
+.task-list { 
+    display: flex; 
+    flex-direction: column; 
+    text-align: center;
+    gap: 15px; }
+.task-row { 
+    display: flex; 
+    align-items: center; 
+    cursor: pointer; }
+.circle-check { 
+    width: 22px; 
+    height: 22px; 
+    border: 2px solid #999; 
+    border-radius: 50%;
+     margin-right: 15px; 
+     background: white; 
+     position: relative; }
+
+/* When task is selected, put the dot inside */
+.task-row.selected .circle-check::after {
+    content: "";
+     width: 12px; 
+     height: 12px;
+      background: #333;
+    border-radius: 50%; 
+    position: absolute; 
+    top: 50%;
+     left: 50%;
+    transform: translate(-50%, -50%);
+}
+.task-name { 
+    color: #431f4d;
+     font-size: 1.1rem; }
+
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+@media screen and (max-width: 798px) {
+    
+    /* 1. Reset the Layout */
+    body {
+        display: block; /* Removes any side-by-side desktop flex */
+        padding: 10px;
+        flex-wrap: nowrap;
+        overflow-x: hidden;
+      
+    }
+
+    /* 2. Turn Sidebar into the Top Purple Bar */
+    .sidebar {
+        width: 470px;
+        height: 50px;
+        position: relative;
+        flex-direction: row; /* Makes it horizontal */
+        background-color: #C9A7BB; /* Light purple from image */
+        padding: 10px 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .brand, .sidebar-profile h4 {
+        display: none; /* Hides text to match the icon-only look in the image */
+
+    }
+
+    /* 3. Navigation Icons */
+    .menu {
+        display: flex;
+        flex-direction: row;
+        gap: 3px;
+        flex-wrap: nowrap;
+    }
+
+    .menu a {
+        text-decoration: none;
+        font-size: 10px;
+        text-align: center;
+        color: #4B244A;
+        padding: 5px;
+        
+    }
+
+    /* Active tab "cut-out" effect */
+    .menu a.active {
+        background: white;
+        border-radius: 8px;
+        margin-top: 0;
+        margin-left: 3px;
+        padding: 5px 5px 5px 5px;
+    }
+
+    /* 8. Logout Button */
+    .logout-btn {
+        margin-top: 10px;
+        background: white;
+        color: #4B244A;
+        padding: 5px 10px;
+        font-size: 12px;
+        border-radius: 10px;
+    }
+    .main-screen { 
+        padding: 15px; 
+        display: flex; 
+        flex-direction: column;
+         gap: 20px; 
+         width: 400px;
+    }
+
+    .box {
+        background-color: #eeeeee; /* Grey background from image */
+        border-radius: 35px; padding: 25px;
+        border: none; box-shadow: none;
+    }
+
+    .timer-flex { 
+        justify-content: center; 
+        align-items: center; 
+        gap: 10px; }
+
+    .input-set input {
+        width: 70px; 
+        height: 70px;
+         font-size: 32px;
+        border: 2px solid #4B244A;
+         border-radius: 12px;
+        text-align: center;
+         background: white;
+    }
+}

@@ -1,0 +1,228 @@
+/* ===== MODAL OVERLAY ===== */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+/* ===== MODAL BOX ===== */
+.modal-box {
+    background: white;
+    width: 480px;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    overflow: hidden;
+    animation: popIn 0.2s ease;
+}
+
+@keyframes popIn {
+    from { transform: scale(0.85); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+}
+
+/* ===== MODAL HEADER ===== */
+.modal-header {
+    background: #4B244A;
+    color: white;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.modal-close {
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    transition: opacity 0.2s;
+}
+
+.modal-close:hover { opacity: 0.7; }
+
+/* ===== MODAL BODY ===== */
+.modal-body {
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.modal-input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+.modal-input:focus { border-color: #C9A7BB; }
+
+.modal-textarea {
+    width: 100%;
+    height: 140px;
+    padding: 12px 14px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    resize: vertical;
+    outline: none;
+    font-family: Arial, sans-serif;
+    transition: border 0.2s;
+}
+
+.modal-textarea:focus { border-color: #C9A7BB; }
+
+/* ===== UPLOAD AREA ===== */
+.upload-area {
+    border: 2px dashed #C9A7BB;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: background 0.2s;
+    color: #888;
+}
+
+.upload-area:hover { background: #f9f0f8; }
+
+.upload-area p { font-size: 16px; margin-bottom: 8px; color: #4B244A; }
+.upload-area span { font-size: 13px; color: #aaa; }
+
+/* ===== MODAL FOOTER ===== */
+.modal-footer {
+    padding: 14px 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    border-top: 1px solid #eee;
+}
+
+.modal-cancel-btn {
+    padding: 10px 22px;
+    background: #f0f0f0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #555;
+}
+
+.modal-cancel-btn:hover { background: #e0e0e0; }
+
+.modal-save-btn {
+    padding: 10px 22px;
+    background: #4B244A;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.modal-save-btn:hover { background: #C9A7BB; }
+
+/* ===== NOTES LIST CARD ===== */
+.notes-list-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.notes-list-card h4 {
+    color: #4B244A;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* ===== NOTE ITEM ===== */
+.note-item {
+    background: #f9f0f8;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.note-item-title {
+    font-weight: bold;
+    color: #4B244A;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.note-item-content {
+    font-size: 13px;
+    color: #666;
+}
+
+.note-delete-btn {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+/* ===== PDF ITEM ===== */
+.pdf-item {
+    background: #fff5f0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pdf-item-name {
+    font-size: 14px;
+    color: #4B244A;
+    font-weight: bold;
+}
+
+.pdf-item-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.pdf-open-btn {
+    background: #4B244A;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.pdf-delete-btn {
+    background: none;
+    border: none;
+    color: red;
+    cursor: pointer;
+    font-size: 16px;
+}

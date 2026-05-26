@@ -1,0 +1,201 @@
+/* Simple Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* 2. WHITE CARD */
+.white-card {
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    padding: 30px 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3. TOP HEADER (Sign in) */
+.form-header {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+.sign-in-btn {
+    background-color: #c7acc2;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* 4. FORM CONTENT CENTERED */
+.form-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertical Center */
+    align-items: flex-start; /* Aligns text to the left */
+    max-width: 500px;
+    margin: 0 auto; /* Horizontal Center */
+    text-align: center;
+}
+
+.title-area h2 {
+    color: #c7acc2;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.title-area p {
+    color: #c7acc2;
+    margin-bottom: 40px;
+}
+
+/* 5. INPUT FIELDS */
+.input-group {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.input-group input {
+    width: 400px; /* Long width as per p2.jpg */
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: lightgrey;
+}
+
+/* 6. LOGIN BUTTON */
+.submit-login-btn {
+    background-color: #c7acc2;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* 7. SOCIAL FOOTER (NO PADDING) */
+.social-register {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #c7acc2;
+    font-weight: bold;
+}
+
+.social-register i {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 480px) {
+    
+    /* 1. Page Wrapper Adjustments */
+    .page-wrapper {
+        padding: 10px;
+        display: flex;
+        align-items: center; /* Centers the card vertically on mobile */
+        justify-content: center;
+        min-height: 100vh;
+        background-color: #f4f1f3; /* Slight off-white/purple background */
+    }
+
+    /* 2. The White Card */
+    .white-card {
+        width: 100%;
+        max-width: 350px; /* Fits perfectly on iPhone 13/14/15/16 */
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    /* 3. Header & Text */
+    .form-header {
+        font-size: 13px;
+        margin-bottom: 20px;
+        text-align: right;
+    }
+
+    .title-area h2 {
+        font-size: 1.5rem; /* Slightly smaller for mobile screens */
+        color: #4B244A; /* Matching your previous purple theme */
+    }
+
+    /* 4. Form Inputs - Tappability is Key! */
+    .input-group {
+        margin-bottom: 15px;
+        
+    }
+
+    .input-group label {
+        font-size: 11px;
+        letter-spacing: 1px;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    .input-group input {
+        width: 100%;
+        height: 45px; /* Taller inputs are easier to tap on mobile */
+        font-size: 16px; /* Prevents iOS from auto-zooming on focus */
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        background-color: lightgrey;
+        box-sizing: border-box; /* Ensures padding doesn't break width */
+    }
+
+    /* 5. Buttons */
+    .submit-login-btn {
+        width: 100%;
+        height: 50px;
+        background-color: #C9A7BB; /* Soft purple from your sidebar */
+        color: white;
+        border: none;
+        border-radius: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+
+    .sign-in-btn {
+        background: none;
+        border: 1px solid #C9A7BB;
+        color: #C9A7BB;
+        padding: 5px 12px;
+        border-radius: 15px;
+        font-size: 12px;
+    }
+
+    /* 6. Social Icons Section */
+    .social-register {
+        margin-top: 25px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .social-register i {
+        font-size: 24px;
+        color: #4B244A;
+    }
+}

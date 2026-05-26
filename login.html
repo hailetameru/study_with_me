@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWithMe - Register</title>
+    <link rel="stylesheet" href="../style/login.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+        
+        <div class="white-card">
+            
+            <header class="form-header">
+                <p>already have account? <button class="sign-in-btn">Sign in</button></p>
+            </header>
+
+            <main class="form-container">
+                <div class="title-area">
+                    <h2>welcome to StudyWithMe</h2>
+                    <p>Register your account</p>
+                </div>
+
+                <form id="registerForm" action="../PHP/register.php" method="POST">
+                    <div class="input-group">
+                        <label>NAME</label>
+                        <input type="text" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>EMAIL</label>
+                        <input type="email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>PASSWORD</label>
+                        <input type="password" name="password" placeholder="Enter your password" required>
+                    </div>
+
+                    <button type="submit" class="submit-login-btn">Login</button>
+                </form>
+
+                <div class="social-register">
+                    <span>create account with</span>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+            </main>
+        </div>
+
+    </div>
+
+    <script src="../script/login.js"></script>
+</body>
+</html>

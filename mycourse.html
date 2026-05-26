@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyWithMe</title>
+    <link rel="stylesheet" href="../STYLE/mycourse.css">
+    <link rel="stylesheet" href="../STYLE/mycourse_modal.css">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="brand"><h3>StudyWithMe</h3></div>
+
+        <div class="sidebar-profile">
+            <img src="../profilepicture.png" alt="Profile" class="sidebar-avatar">
+            <h4>Loading...</h4>
+        </div>
+
+        <nav class="menu">
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="mycourse.html" class="active">📚 My courses</a>
+            <a href="schedule.html">📅 Schedule</a>
+            <a href="studypartner.html">👤 STUDYPARTNER</a>
+            <a href="setting.html">⚙️ Settings</a>
+            <a href="aboutus.html">About us</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <button class="logout-btn" id="logoutBtn">Log out</button>
+        </div>
+    </div>
+
+    <div class="main-content">
+
+        <div class="center-panel">
+            <div class="white-card">
+                <div class="badge">Daily</div>
+                <h3>My courses:</h3>
+
+                <table class="course-table">
+                    <thead>
+                        <tr>
+                            <th>C.CODE</th>
+                            <th>C.NAME</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="courseTableBody">
+                        <!-- loaded from database -->
+                    </tbody>
+                </table>
+
+                <div class="exam-section">
+                    <h4>EXAM SCHEDULE</h4>
+                    <div class="exam-list" id="examList">
+                        <!-- loaded from database -->
+                    </div>
+                    <button class="purple-btn" style="margin-top:10px;" onclick="addExam()">+ Add Exam</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="motivation-card">
+                <div class="badge-purple">MOTIVATION</div>
+                <div class="quotes-container">
+                    <p class="quote-text italic-quote">"FOCUS ON THE GOAL<br>NOT THE STRUGGLE"</p>
+                    <p class="quote-text italic-quote">"STUDY NOW AND<br>BE PROUD LATER"</p>
+                    <p class="quote-text italic-quote">"The future belongs to those who believe in the beauty of their dreams"</p>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="purple-btn" onclick="openNotesModal()">📝 ADD NEW NOTES</button>
+                <button class="purple-btn" onclick="openPdfModal()">📄 ADD PDF'S</button>
+                <button class="purple-btn" onclick="addSubject()">➕ ADD NEW SUBJECT</button>
+            </div>
+
+            <!-- VIEW NOTES LIST -->
+            <div class="notes-list-card" id="notesListCard" style="display:none;">
+                <h4>📝 My Notes</h4>
+                <div id="notesList"></div>
+            </div>
+
+            <!-- VIEW PDF LIST -->
+            <div class="notes-list-card" id="pdfListCard" style="display:none;">
+                <h4>📄 My PDFs</h4>
+                <div id="pdfList"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ===== NOTES MODAL ===== -->
+    <div class="modal-overlay" id="notesModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>📝 Add New Note</h3>
+                <span class="modal-close" onclick="closeNotesModal()">✕</span>
+            </div>
+            <div class="modal-body">
+                <input type="text" id="noteTitle" placeholder="Note Title..." class="modal-input">
+                <textarea id="noteContent" placeholder="Write your note here..." class="modal-textarea"></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-cancel-btn" onclick="closeNotesModal()">Cancel</button>
+                <button class="modal-save-btn" onclick="saveNote()">Save Note</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PDF UPLOAD MODAL ===== -->
+    <div class="modal-overlay" id="pdfModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>📄 Upload PDF</h3>
+                <span class="modal-close" onclick="closePdfModal()">✕</span>
+            </div>
+            <div class="modal-body">
+                <div class="upload-area" onclick="document.getElementById('pdfFileInput').click()">
+                    <p>📂 Click here to choose a PDF file</p>
+                    <span id="selectedFileName">No file selected</span>
+                </div>
+                <input type="file" id="pdfFileInput" accept=".pdf" style="display:none;" onchange="showFileName(this)">
+            </div>
+            <div class="modal-footer">
+                <button class="modal-cancel-btn" onclick="closePdfModal()">Cancel</button>
+                <button class="modal-save-btn" onclick="uploadPdf()">Upload PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">© 2026 copyright StudyWithMe</footer>
+
+    <script src="../SCRIPT/global.js"></script>
+    <script src="../SCRIPT/mycourse.js"></script>
+</body>
+</html>
